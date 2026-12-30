@@ -31,4 +31,4 @@ Bowerly processes files locally. It does not upload files or use analytics or te
 
 ## Preview status
 
-Bowerly is an early preview. Scan behavior and performance can vary by file type and folder size. Back up important files before using any file-cleanup utility.
+Bowerly is an early preview. Scan behavior and performance can vary by file type and folder size. Selected copies move to the marked Bowerly Archive only after confirmation; files are not permanently deleted.
